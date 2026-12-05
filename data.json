@@ -5,946 +5,1081 @@
         "time": "04:56",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "450H"
       },
       {
         "time": "05:15",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "532H"
       },
       {
         "time": "05:36",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "580H"
       },
       {
         "time": "05:46",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "570H"
       },
       {
         "time": "05:57",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1120M"
       },
       {
         "time": "06:05",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "530H"
       },
       {
         "time": "06:17",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "682H"
       },
       {
         "time": "06:24",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "2322M"
       },
       {
         "time": "06:32",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "650H"
       },
       {
         "time": "06:40",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "634H"
       },
       {
         "time": "06:49",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "632H"
       },
       {
         "time": "06:54",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1124M"
       },
       {
         "time": "07:01",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "686H"
       },
       {
         "time": "07:06",
         "type": "快速",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "656H"
       },
       {
         "time": "07:10",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "326M"
       },
       {
         "time": "07:15",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "780H"
       },
       {
         "time": "07:18",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1128M"
       },
       {
         "time": "07:23",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "330M"
       },
       {
         "time": "07:26",
         "type": "快速",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "752H"
       },
       {
         "time": "07:33",
         "type": "快速",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "770H"
       },
       {
         "time": "07:37",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "788H"
       },
       {
         "time": "07:41",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1132M"
       },
       {
         "time": "07:46",
         "type": "快速",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "730H"
       },
       {
         "time": "07:50",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "334M"
       },
       {
         "time": "07:54",
         "type": "快速",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "754H"
       },
       {
         "time": "07:57",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1136M"
       },
       {
         "time": "08:01",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "782H"
       },
       {
         "time": "08:07",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "338M"
       },
       {
         "time": "08:11",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "750H"
       },
       {
         "time": "08:15",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1140M"
       },
       {
         "time": "08:20",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "884H"
       },
       {
         "time": "08:26",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "2342M"
       },
       {
         "time": "08:34",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "832H"
       },
       {
         "time": "08:42",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1144M"
       },
       {
         "time": "08:51",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "886H"
       },
       {
         "time": "09:00",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1146M"
       },
       {
         "time": "09:10",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "880H"
       },
       {
         "time": "09:18",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1148M"
       },
       {
         "time": "09:28",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "988H"
       },
       {
         "time": "09:32",
         "type": "特別快速",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "3150M"
       },
       {
         "time": "09:39",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "934H"
       },
       {
         "time": "09:48",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1152M"
       },
       {
         "time": "09:58",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "950H"
       },
       {
         "time": "10:08",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1154M"
       },
       {
         "time": "10:20",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1084H"
       },
       {
         "time": "10:28",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "358M"
       },
       {
         "time": "10:32",
         "type": "特別快速",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "3156M"
       },
       {
         "time": "10:40",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1032H"
       },
       {
         "time": "10:53",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1160M"
       },
       {
         "time": "11:02",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1082H"
       },
       {
         "time": "11:09",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1162M"
       },
       {
         "time": "11:20",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1180H"
       },
       {
         "time": "11:32",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1164M"
       },
       {
         "time": "11:40",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1188H"
       },
       {
         "time": "11:53",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1166M"
       },
       {
         "time": "12:02",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1186H"
       },
       {
         "time": "12:10",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1168M"
       },
       {
         "time": "12:20",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1284H"
       },
       {
         "time": "12:32",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1170M"
       },
       {
         "time": "12:41",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1232H"
       },
       {
         "time": "12:53",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1172M"
       },
       {
         "time": "13:02",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1250H"
       },
       {
         "time": "13:10",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1174M"
       },
       {
         "time": "13:20",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1380H"
       },
       {
         "time": "13:32",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1176M"
       },
       {
         "time": "13:41",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1388H"
       },
       {
         "time": "13:53",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1178M"
       },
       {
         "time": "14:02",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1382H"
       },
       {
         "time": "14:10",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1180M"
       },
       {
         "time": "14:20",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1484H"
       },
       {
         "time": "14:32",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1182M"
       },
       {
         "time": "14:41",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1432H"
       },
       {
         "time": "14:53",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1184M"
       },
       {
         "time": "15:02",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1486H"
       },
       {
         "time": "15:10",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1186M"
       },
       {
         "time": "15:20",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1580H"
       },
       {
         "time": "15:32",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1188M"
       },
       {
         "time": "15:41",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1588H"
       },
       {
         "time": "15:51",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1190M"
       },
       {
         "time": "16:01",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1584H"
       },
       {
         "time": "16:09",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1650H"
       },
       {
         "time": "16:21",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1192M"
       },
       {
         "time": "16:29",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "2394M"
       },
       {
         "time": "16:40",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1632H"
       },
       {
         "time": "16:50",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1196M"
       },
       {
         "time": "16:57",
         "type": "快速",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1660H"
       },
       {
         "time": "17:03",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "398M"
       },
       {
         "time": "17:10",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1680H"
       },
       {
         "time": "17:21",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1220M"
       },
       {
         "time": "17:30",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1788H"
       },
       {
         "time": "17:39",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "422M"
       },
       {
         "time": "17:49",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1784H"
       },
       {
         "time": "17:56",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1224M"
       },
       {
         "time": "18:06",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1886H"
       },
       {
         "time": "18:10",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "426M"
       },
       {
         "time": "18:20",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1850H"
       },
       {
         "time": "18:27",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1228M"
       },
       {
         "time": "18:33",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1840H"
       },
       {
         "time": "18:37",
         "type": "快速",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1890H"
       },
       {
         "time": "18:42",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "430M"
       },
       {
         "time": "18:53",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1832H"
       },
       {
         "time": "18:57",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1232M"
       },
       {
         "time": "19:05",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1842H"
       },
       {
         "time": "19:09",
         "type": "快速",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1982H"
       },
       {
         "time": "19:12",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "434M"
       },
       {
         "time": "19:22",
         "type": "快速",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1988H"
       },
       {
         "time": "19:28",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1236M"
       },
       {
         "time": "19:34",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1984H"
       },
       {
         "time": "19:39",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "2438M"
       },
       {
         "time": "19:52",
         "type": "快速",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1986H"
       },
       {
         "time": "19:59",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1240M"
       },
       {
         "time": "20:09",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1950H"
       },
       {
         "time": "20:21",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1242M"
       },
       {
         "time": "20:31",
         "type": "快速",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2094H"
       },
       {
         "time": "20:37",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "2444M"
       },
       {
         "time": "20:42",
         "type": "快速",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2080H"
       },
       {
         "time": "20:54",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1246M"
       },
       {
         "time": "21:04",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2032H"
       },
       {
         "time": "21:12",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "448M"
       },
       {
         "time": "21:26",
         "type": "快速",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2142H"
       },
       {
         "time": "21:35",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1250M"
       },
       {
         "time": "21:48",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2182H"
       },
       {
         "time": "22:00",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1252M"
       },
       {
         "time": "22:13",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2250H"
       },
       {
         "time": "22:26",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "454M"
       },
       {
         "time": "22:35",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2290H"
       },
       {
         "time": "22:49",
         "type": "普通",
-        "dest": "品川",
-        "green": null,
-        "note": ""
+        "dest": "上野",
+        "green": true,
+        "note": "",
+        "trainNumber": "2456M"
       },
       {
         "time": "22:58",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "458M"
       },
       {
         "time": "23:05",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2388H"
       },
       {
         "time": "23:13",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2386H"
       },
       {
         "time": "23:23",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "460M"
       },
       {
         "time": "23:34",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2394H"
       },
       {
         "time": "23:46",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2380H"
       },
       {
         "time": "23:57",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2384H"
       },
       {
         "time": "24:06",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2382H"
       }
     ],
     "holiday": [
@@ -952,932 +1087,1065 @@
         "time": "04:56",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "450H"
       },
       {
         "time": "05:15",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "532H"
       },
       {
         "time": "05:36",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "580H"
       },
       {
         "time": "05:46",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "570H"
       },
       {
         "time": "05:57",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1120M"
       },
       {
         "time": "06:05",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "530H"
       },
       {
         "time": "06:17",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "682H"
       },
       {
         "time": "06:24",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "2322M"
       },
       {
         "time": "06:32",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "650H"
       },
       {
         "time": "06:40",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "634H"
       },
       {
         "time": "06:49",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "632H"
       },
       {
         "time": "06:54",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1124M"
       },
       {
         "time": "07:01",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "686H"
       },
       {
         "time": "07:07",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "326M"
       },
       {
         "time": "07:13",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "780H"
       },
       {
         "time": "07:20",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "330M"
       },
       {
         "time": "07:24",
         "type": "快速",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "752H"
       },
       {
         "time": "07:31",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "770H"
       },
       {
         "time": "07:36",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "788H"
       },
       {
         "time": "07:42",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1134M"
       },
       {
         "time": "07:47",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "730H"
       },
       {
         "time": "07:54",
         "type": "快速",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "754H"
       },
       {
         "time": "07:59",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "336M"
       },
       {
         "time": "08:06",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "782H"
       },
       {
         "time": "08:12",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1138M"
       },
       {
         "time": "08:16",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "850H"
       },
       {
         "time": "08:21",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "884H"
       },
       {
         "time": "08:26",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1140M"
       },
       {
         "time": "08:33",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "832H"
       },
       {
         "time": "08:41",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1142M"
       },
       {
         "time": "08:48",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "886H"
       },
       {
         "time": "08:56",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1144M"
       },
       {
         "time": "09:02",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "880H"
       },
       {
         "time": "09:09",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1146M"
       },
       {
         "time": "09:15",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "988H"
       },
       {
         "time": "09:20",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": "特定日時刻変更あり"
+        "green": true,
+        "note": "特定日時刻変更あり",
+        "trainNumber": "1148M"
       },
       {
         "time": "09:27",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "970H"
       },
       {
         "time": "09:32",
         "type": "特別快速",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "3150M"
       },
       {
         "time": "09:39",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "934H"
       },
       {
         "time": "09:47",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "982H"
       },
       {
         "time": "09:53",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1152M"
       },
       {
         "time": "10:01",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "950H"
       },
       {
         "time": "10:10",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1154M"
       },
       {
         "time": "10:20",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1032H"
       },
       {
         "time": "10:28",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "358M"
       },
       {
         "time": "10:32",
         "type": "特別快速",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "3156M"
       },
       {
         "time": "10:40",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1080H"
       },
       {
         "time": "10:53",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1160M"
       },
       {
         "time": "11:02",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1030H"
       },
       {
         "time": "11:09",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": "特定日時刻変更あり"
+        "green": true,
+        "note": "特定日時刻変更あり",
+        "trainNumber": "1162M"
       },
       {
         "time": "11:20",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1188H"
       },
       {
         "time": "11:32",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1164M"
       },
       {
         "time": "11:39",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1170H"
       },
       {
         "time": "11:53",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1166M"
       },
       {
         "time": "12:02",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1186H"
       },
       {
         "time": "12:10",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1168M"
       },
       {
         "time": "12:20",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1232H"
       },
       {
         "time": "12:32",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1170M"
       },
       {
         "time": "12:41",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1280H"
       },
       {
         "time": "12:53",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1172M"
       },
       {
         "time": "13:02",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1250H"
       },
       {
         "time": "13:10",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1174M"
       },
       {
         "time": "13:20",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1388H"
       },
       {
         "time": "13:32",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1176M"
       },
       {
         "time": "13:41",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1370H"
       },
       {
         "time": "13:53",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1178M"
       },
       {
         "time": "14:02",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1330H"
       },
       {
         "time": "14:10",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1180M"
       },
       {
         "time": "14:20",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1432H"
       },
       {
         "time": "14:32",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1182M"
       },
       {
         "time": "14:41",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1480H"
       },
       {
         "time": "14:53",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": "特定日時刻変更あり"
+        "green": true,
+        "note": "特定日時刻変更あり",
+        "trainNumber": "1184M"
       },
       {
         "time": "15:02",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1486H"
       },
       {
         "time": "15:10",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1186M"
       },
       {
         "time": "15:20",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1588H"
       },
       {
         "time": "15:32",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1188M"
       },
       {
         "time": "15:41",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1570H"
       },
       {
         "time": "15:53",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1190M"
       },
       {
         "time": "16:05",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1650H"
       },
       {
         "time": "16:11",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1192M"
       },
       {
         "time": "16:22",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1632H"
       },
       {
         "time": "16:29",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "2394M"
       },
       {
         "time": "16:40",
         "type": "快速",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1680H"
       },
       {
         "time": "16:49",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1196M"
       },
       {
         "time": "16:56",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1660H"
       },
       {
         "time": "17:05",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "398M"
       },
       {
         "time": "17:10",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1730H"
       },
       {
         "time": "17:22",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1220M"
       },
       {
         "time": "17:31",
         "type": "快速",
         "dest": "品川",
-        "green": null,
-        "note": "特定日時刻変更あり"
+        "green": false,
+        "note": "特定日時刻変更あり",
+        "trainNumber": "1788H"
       },
       {
         "time": "17:39",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "422M"
       },
       {
         "time": "17:49",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1762H"
       },
       {
         "time": "17:54",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1224M"
       },
       {
         "time": "17:59",
         "type": "快速",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1750H"
       },
       {
         "time": "18:05",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "426M"
       },
       {
         "time": "18:12",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1886H"
       },
       {
         "time": "18:24",
         "type": "快速",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1832H"
       },
       {
         "time": "18:32",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1228M"
       },
       {
         "time": "18:40",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "430M"
       },
       {
         "time": "18:49",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1890H"
       },
       {
         "time": "18:56",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1232M"
       },
       {
         "time": "19:01",
         "type": "快速",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1860H"
       },
       {
         "time": "19:07",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1970H"
       },
       {
         "time": "19:13",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "434M"
       },
       {
         "time": "19:22",
         "type": "快速",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1930H"
       },
       {
         "time": "19:29",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1236M"
       },
       {
         "time": "19:39",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "2438M"
       },
       {
         "time": "19:52",
         "type": "快速",
-        "dest": "品川",
-        "green": null,
-        "note": ""
+        "dest": "上野",
+        "green": false,
+        "note": "",
+        "trainNumber": "1962H"
       },
       {
         "time": "19:59",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1240M"
       },
       {
         "time": "20:09",
         "type": "快速",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1986H"
       },
       {
         "time": "20:20",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1242M"
       },
       {
         "time": "20:27",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2050H"
       },
       {
         "time": "20:32",
         "type": "快速",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2090H"
       },
       {
         "time": "20:37",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "2444M"
       },
       {
         "time": "20:42",
         "type": "快速",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2080H"
       },
       {
         "time": "20:54",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1246M"
       },
       {
         "time": "21:04",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2032H"
       },
       {
         "time": "21:12",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "448M"
       },
       {
         "time": "21:26",
         "type": "快速",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2160H"
       },
       {
         "time": "21:35",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1250M"
       },
       {
         "time": "21:48",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2162H"
       },
       {
         "time": "22:00",
         "type": "普通",
         "dest": "品川",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1252M"
       },
       {
         "time": "22:13",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2250H"
       },
       {
         "time": "22:26",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "454M"
       },
       {
         "time": "22:35",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2270H"
       },
       {
         "time": "22:49",
         "type": "普通",
-        "dest": "品川",
-        "green": null,
-        "note": ""
+        "dest": "上野",
+        "green": true,
+        "note": "",
+        "trainNumber": "2456M"
       },
       {
         "time": "22:58",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "458M"
       },
       {
         "time": "23:05",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2330H"
       },
       {
         "time": "23:13",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2386H"
       },
       {
         "time": "23:23",
         "type": "普通",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "460M"
       },
       {
         "time": "23:34",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2390H"
       },
       {
         "time": "23:46",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2380H"
       },
       {
         "time": "23:57",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2366H"
       },
       {
         "time": "24:06",
         "type": "快速",
         "dest": "上野",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2362H"
       }
     ]
   },
@@ -1890,7 +2158,8 @@
         "green": false,
         "note": "",
         "platform": 9,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "471H"
       },
       {
         "time": "05:03",
@@ -1899,7 +2168,8 @@
         "green": false,
         "note": "",
         "platform": 12,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "531H"
       },
       {
         "time": "05:11",
@@ -1908,7 +2178,8 @@
         "green": true,
         "note": "",
         "platform": 9,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "321M"
       },
       {
         "time": "05:31",
@@ -1917,7 +2188,8 @@
         "green": false,
         "note": "",
         "platform": 11,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "551H"
       },
       {
         "time": "05:51",
@@ -1926,7 +2198,8 @@
         "green": false,
         "note": "",
         "platform": 12,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "533H"
       },
       {
         "time": "06:04",
@@ -1935,7 +2208,8 @@
         "green": true,
         "note": "",
         "platform": 9,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "325M"
       },
       {
         "time": "06:13",
@@ -1944,7 +2218,8 @@
         "green": false,
         "note": "",
         "platform": 11,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "681H"
       },
       {
         "time": "06:22",
@@ -1953,7 +2228,8 @@
         "green": false,
         "note": "",
         "platform": 12,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "671H"
       },
       {
         "time": "06:31",
@@ -1962,7 +2238,8 @@
         "green": true,
         "note": "",
         "platform": 9,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "327M"
       },
       {
         "time": "06:41",
@@ -1971,7 +2248,8 @@
         "green": false,
         "note": "",
         "platform": 11,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "631H"
       },
       {
         "time": "06:49",
@@ -1980,7 +2258,8 @@
         "green": true,
         "note": "",
         "platform": 6,
-        "originUeno": false
+        "originUeno": false,
+        "trainNumber": "1129M"
       },
       {
         "time": "06:54",
@@ -1989,7 +2268,8 @@
         "green": false,
         "note": "",
         "platform": 12,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "683H"
       },
       {
         "time": "07:02",
@@ -1998,7 +2278,8 @@
         "green": true,
         "note": "",
         "platform": 10,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "331M"
       },
       {
         "time": "07:10",
@@ -2007,7 +2288,8 @@
         "green": false,
         "note": "",
         "platform": 12,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "751H"
       },
       {
         "time": "07:16",
@@ -2016,7 +2298,8 @@
         "green": false,
         "note": "",
         "platform": 11,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "735H"
       },
       {
         "time": "07:24",
@@ -2025,7 +2308,8 @@
         "green": true,
         "note": "",
         "platform": 9,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "333M"
       },
       {
         "time": "07:33",
@@ -2034,7 +2318,8 @@
         "green": false,
         "note": "",
         "platform": 11,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "733H"
       },
       {
         "time": "07:41",
@@ -2043,7 +2328,8 @@
         "green": true,
         "note": "",
         "platform": 6,
-        "originUeno": false
+        "originUeno": false,
+        "trainNumber": "1135M"
       },
       {
         "time": "07:50",
@@ -2052,7 +2338,8 @@
         "green": false,
         "note": "",
         "platform": 12,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "787H"
       },
       {
         "time": "07:57",
@@ -2061,7 +2348,8 @@
         "green": true,
         "note": "",
         "platform": 10,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "2337M"
       },
       {
         "time": "08:06",
@@ -2070,7 +2358,8 @@
         "green": false,
         "note": "",
         "platform": 11,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "881H"
       },
       {
         "time": "08:14",
@@ -2079,7 +2368,8 @@
         "green": true,
         "note": "",
         "platform": 12,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "339M"
       },
       {
         "time": "08:25",
@@ -2088,7 +2378,8 @@
         "green": false,
         "note": "",
         "platform": 11,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "889H"
       },
       {
         "time": "08:35",
@@ -2097,7 +2388,8 @@
         "green": true,
         "note": "",
         "platform": 10,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "2341M"
       },
       {
         "time": "08:39",
@@ -2106,7 +2398,8 @@
         "green": false,
         "note": "",
         "platform": 11,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "883H"
       },
       {
         "time": "08:49",
@@ -2115,7 +2408,8 @@
         "green": true,
         "note": "",
         "platform": 10,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "343M"
       },
       {
         "time": "08:55",
@@ -2124,7 +2418,8 @@
         "green": false,
         "note": "",
         "platform": 12,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "851H"
       },
       {
         "time": "09:06",
@@ -2133,7 +2428,8 @@
         "green": true,
         "note": "",
         "platform": 10,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "2345M"
       },
       {
         "time": "09:12",
@@ -2142,7 +2438,8 @@
         "green": false,
         "note": "",
         "platform": 11,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "985H"
       },
       {
         "time": "09:20",
@@ -2151,7 +2448,8 @@
         "green": false,
         "note": "",
         "platform": 12,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "933H"
       },
       {
         "time": "09:25",
@@ -2160,7 +2458,8 @@
         "green": true,
         "note": "",
         "platform": 6,
-        "originUeno": false
+        "originUeno": false,
+        "trainNumber": "1147M"
       },
       {
         "time": "09:35",
@@ -2169,7 +2468,8 @@
         "green": false,
         "note": "",
         "platform": 11,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "987H"
       },
       {
         "time": "09:45",
@@ -2178,7 +2478,8 @@
         "green": false,
         "note": "",
         "platform": 11,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "981H"
       },
       {
         "time": "09:54",
@@ -2187,7 +2488,8 @@
         "green": true,
         "note": "",
         "platform": 6,
-        "originUeno": false
+        "originUeno": false,
+        "trainNumber": "1149M"
       },
       {
         "time": "10:07",
@@ -2196,7 +2498,8 @@
         "green": true,
         "note": "",
         "platform": 6,
-        "originUeno": false
+        "originUeno": false,
+        "trainNumber": "1151M"
       },
       {
         "time": "10:16",
@@ -2205,7 +2508,8 @@
         "green": false,
         "note": "",
         "platform": 12,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "1089H"
       },
       {
         "time": "10:33",
@@ -2214,7 +2518,8 @@
         "green": true,
         "note": "",
         "platform": 6,
-        "originUeno": false
+        "originUeno": false,
+        "trainNumber": "1153M"
       },
       {
         "time": "10:39",
@@ -2223,7 +2528,8 @@
         "green": false,
         "note": "",
         "platform": 12,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "1051H"
       },
       {
         "time": "10:51",
@@ -2232,7 +2538,8 @@
         "green": true,
         "note": "",
         "platform": 6,
-        "originUeno": false
+        "originUeno": false,
+        "trainNumber": "1155M"
       },
       {
         "time": "11:02",
@@ -2241,7 +2548,8 @@
         "green": false,
         "note": "",
         "platform": 11,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "1185H"
       },
       {
         "time": "11:12",
@@ -2250,637 +2558,908 @@
         "green": true,
         "note": "",
         "platform": 6,
-        "originUeno": false
+        "originUeno": false,
+        "trainNumber": "1157M"
       },
       {
         "time": "11:22",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1133H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "11:32",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1159M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "11:42",
         "type": "快速",
         "dest": "成田",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1183H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "11:52",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1161M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "12:02",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1281H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "12:12",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1163M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "12:22",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1289H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "12:32",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1165M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "12:42",
         "type": "快速",
         "dest": "成田",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1287H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "12:52",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1167M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "13:02",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1385H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "13:12",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1169M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "13:22",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1333H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "13:32",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1171M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "13:42",
         "type": "快速",
         "dest": "成田",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1351H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "13:52",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1173M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "14:02",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1481H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "14:12",
         "type": "普通",
         "dest": "水戸",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1175M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "14:22",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1489H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "14:32",
         "type": "普通",
         "dest": "勝田",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1177M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "14:42",
         "type": "快速",
         "dest": "成田",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1483H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "14:52",
         "type": "普通",
         "dest": "水戸",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1179M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "15:02",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1585H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "15:11",
         "type": "特別快速",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "3181M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "15:13",
         "type": "普通",
         "dest": "勝田",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "383M",
+        "platform": 8,
+        "originUeno": true
       },
       {
         "time": "15:22",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1533H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "15:32",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1185M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "15:42",
         "type": "快速",
         "dest": "成田",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1587H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "15:51",
         "type": "普通",
         "dest": "高萩",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1187M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "16:02",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1681H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "16:11",
         "type": "特別快速",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "3189M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "16:13",
         "type": "普通",
         "dest": "水戸",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "391M",
+        "platform": 8,
+        "originUeno": true
       },
       {
         "time": "16:23",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1689H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "16:32",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1193M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "16:42",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1685H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "16:51",
         "type": "普通",
         "dest": "高萩",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1195M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "17:02",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1751H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "17:12",
         "type": "普通",
         "dest": "勝田",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1197M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "17:22",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1791H",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "17:32",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1733H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "17:38",
         "type": "普通",
         "dest": "勝田",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1199M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "17:46",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1743H",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "17:54",
         "type": "普通",
         "dest": "勝田",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "421M",
+        "platform": 10,
+        "originUeno": true
       },
       {
         "time": "18:03",
         "type": "快速",
         "dest": "成田",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1881H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "18:07",
         "type": "普通",
         "dest": "水戸",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1223M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "18:14",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1889H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "18:20",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "2425M",
+        "platform": 10,
+        "originUeno": true
       },
       {
         "time": "18:25",
         "type": "快速",
         "dest": "成田",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1861H",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "18:33",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1885H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "18:40",
         "type": "普通",
         "dest": "勝田",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1227M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "18:45",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1887H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "18:50",
         "type": "快速",
         "dest": "成田",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1893H",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "18:54",
         "type": "普通",
         "dest": "勝田",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "429M",
+        "platform": 10,
+        "originUeno": true
       },
       {
         "time": "19:03",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1951H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "19:10",
         "type": "普通",
         "dest": "勝田",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1231M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "19:14",
         "type": "快速",
         "dest": "成田",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1941H",
+        "platform": 10,
+        "originUeno": true
       },
       {
         "time": "19:22",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "2433M",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "19:26",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1995H",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "19:36",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1933H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "19:42",
         "type": "普通",
         "dest": "勝田",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1235M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "19:49",
         "type": "快速",
         "dest": "成田",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1991H",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "19:54",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "2437M",
+        "platform": 10,
+        "originUeno": true
       },
       {
         "time": "20:04",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2043H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "20:11",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1239M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "20:19",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2083H",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "20:25",
         "type": "普通",
         "dest": "水戸",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "441M",
+        "platform": 10,
+        "originUeno": true
       },
       {
         "time": "20:33",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2085H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "20:41",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1243M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "20:48",
         "type": "快速",
         "dest": "成田",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2089H",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "20:56",
         "type": "普通",
         "dest": "勝田",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "445M",
+        "platform": 9,
+        "originUeno": true
       },
       {
         "time": "21:07",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2151H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "21:14",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1247M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "21:24",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2187H",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "21:34",
         "type": "普通",
         "dest": "勝田",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "449M",
+        "platform": 10,
+        "originUeno": true
       },
       {
         "time": "21:44",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2195H",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "21:54",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1251M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "22:02",
         "type": "快速",
         "dest": "成田",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2233H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "22:11",
         "type": "普通",
         "dest": "勝田",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1253M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "22:22",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2281H",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "22:32",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "2455M",
+        "platform": 10,
+        "originUeno": true
       },
       {
         "time": "22:42",
         "type": "快速",
         "dest": "成田",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2243H",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "22:52",
         "type": "普通",
         "dest": "勝田",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1257M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "23:02",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2383H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "23:12",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1259M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "23:21",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2391H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "23:31",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2351H",
+        "platform": 10,
+        "originUeno": true
       },
       {
         "time": "23:42",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "2461M",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "23:49",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2389H",
+        "platform": 10,
+        "originUeno": true
       },
       {
         "time": "24:00",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2487H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "24:12",
         "type": "快速",
         "dest": "我孫子",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2495H",
+        "platform": 11,
+        "originUeno": true
       }
     ],
     "holiday": [
@@ -2891,7 +3470,8 @@
         "green": false,
         "note": "",
         "platform": 9,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "471H"
       },
       {
         "time": "05:03",
@@ -2900,7 +3480,8 @@
         "green": false,
         "note": "",
         "platform": 12,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "531H"
       },
       {
         "time": "05:11",
@@ -2909,7 +3490,8 @@
         "green": true,
         "note": "",
         "platform": 9,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "321M"
       },
       {
         "time": "05:31",
@@ -2918,7 +3500,8 @@
         "green": false,
         "note": "",
         "platform": 11,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "551H"
       },
       {
         "time": "05:51",
@@ -2927,7 +3510,8 @@
         "green": false,
         "note": "",
         "platform": 12,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "533H"
       },
       {
         "time": "06:04",
@@ -2936,7 +3520,8 @@
         "green": true,
         "note": "",
         "platform": 9,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "325M"
       },
       {
         "time": "06:13",
@@ -2945,7 +3530,8 @@
         "green": false,
         "note": "",
         "platform": 11,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "681H"
       },
       {
         "time": "06:22",
@@ -2954,7 +3540,8 @@
         "green": false,
         "note": "",
         "platform": 12,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "671H"
       },
       {
         "time": "06:31",
@@ -2963,7 +3550,8 @@
         "green": true,
         "note": "",
         "platform": 9,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "327M"
       },
       {
         "time": "06:41",
@@ -2972,7 +3560,8 @@
         "green": false,
         "note": "",
         "platform": 12,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "631H"
       },
       {
         "time": "06:49",
@@ -2981,7 +3570,8 @@
         "green": true,
         "note": "",
         "platform": 6,
-        "originUeno": false
+        "originUeno": false,
+        "trainNumber": "1129M"
       },
       {
         "time": "06:54",
@@ -2990,7 +3580,8 @@
         "green": false,
         "note": "",
         "platform": 11,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "683H"
       },
       {
         "time": "07:02",
@@ -2999,7 +3590,8 @@
         "green": true,
         "note": "",
         "platform": 10,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "331M"
       },
       {
         "time": "07:10",
@@ -3008,7 +3600,8 @@
         "green": false,
         "note": "",
         "platform": 12,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "751H"
       },
       {
         "time": "07:16",
@@ -3017,7 +3610,8 @@
         "green": false,
         "note": "",
         "platform": 11,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "735H"
       },
       {
         "time": "07:24",
@@ -3026,7 +3620,8 @@
         "green": true,
         "note": "",
         "platform": 9,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "333M"
       },
       {
         "time": "07:33",
@@ -3035,764 +3630,1078 @@
         "green": false,
         "note": "",
         "platform": 12,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "733H"
       },
       {
         "time": "07:40",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
+        "green": true,
         "note": "",
-        "platform": 6
+        "platform": 6,
+        "trainNumber": "1135M",
+        "originUeno": false
       },
       {
         "time": "07:47",
         "type": "快速",
         "dest": "取手",
-        "green": null,
+        "green": false,
         "note": "",
-        "platform": 11
+        "platform": 11,
+        "trainNumber": "787H",
+        "originUeno": true
       },
       {
         "time": "07:54",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
+        "green": true,
         "note": "",
-        "platform": 10
+        "platform": 10,
+        "trainNumber": "2337M",
+        "originUeno": true
       },
       {
         "time": "08:02",
         "type": "快速",
         "dest": "取手",
-        "green": null,
+        "green": false,
         "note": "",
-        "platform": 12
+        "platform": 12,
+        "trainNumber": "881H",
+        "originUeno": true
       },
       {
         "time": "08:12",
         "type": "快速",
         "dest": "取手",
-        "green": null,
+        "green": false,
         "note": "",
-        "platform": 12
+        "platform": 12,
+        "trainNumber": "889H",
+        "originUeno": true
       },
       {
         "time": "08:18",
         "type": "快速",
         "dest": "取手",
-        "green": null,
+        "green": false,
         "note": "",
-        "platform": 10
+        "platform": 10,
+        "trainNumber": "871H",
+        "originUeno": true
       },
       {
         "time": "08:24",
         "type": "普通",
         "dest": "勝田",
-        "green": null,
+        "green": true,
         "note": "",
-        "platform": 11
+        "platform": 11,
+        "trainNumber": "339M",
+        "originUeno": true
       },
       {
         "time": "08:35",
         "type": "快速",
         "dest": "成田",
-        "green": null,
+        "green": false,
         "note": "",
-        "platform": 12
+        "platform": 12,
+        "trainNumber": "831H",
+        "originUeno": true
       },
       {
         "time": "08:42",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "883H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "08:49",
         "type": "普通",
         "dest": "勝田",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "343M",
+        "platform": 10,
+        "originUeno": true
       },
       {
         "time": "08:57",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "851H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "09:05",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "985H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "09:12",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1145M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "09:18",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "933H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "09:25",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1147M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "09:34",
         "type": "快速",
         "dest": "成田",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "987H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "09:38",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "981H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "09:44",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1149M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "09:54",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "989H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "10:08",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1071H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "10:12",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1151M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "10:23",
         "type": "快速",
         "dest": "我孫子",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1083H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "10:32",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1153M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "10:39",
         "type": "快速",
         "dest": "成田",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1051H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "10:51",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1155M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "11:02",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1133H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "11:12",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1157M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "11:22",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1181H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "11:32",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1159M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "11:42",
         "type": "快速",
         "dest": "成田",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1131H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "11:52",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1161M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "12:02",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1289H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "12:12",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1163M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "12:22",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1271H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "12:32",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1165M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "12:42",
         "type": "快速",
         "dest": "成田",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1287H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "12:52",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1167M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "13:02",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1333H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "13:12",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1169M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "13:22",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1381H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "13:32",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1171M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "13:42",
         "type": "快速",
         "dest": "成田",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1351H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "13:52",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1173M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "14:02",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1489H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "14:12",
         "type": "普通",
         "dest": "水戸",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1175M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "14:22",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1471H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "14:32",
         "type": "普通",
         "dest": "勝田",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1177M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "14:42",
         "type": "快速",
         "dest": "成田",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1431H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "14:52",
         "type": "普通",
         "dest": "水戸",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1179M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "15:02",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1533H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "15:11",
         "type": "特別快速",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "3181M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "15:13",
         "type": "普通",
         "dest": "勝田",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "383M",
+        "platform": 8,
+        "originUeno": true
       },
       {
         "time": "15:22",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1581H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "15:32",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1185M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "15:42",
         "type": "快速",
         "dest": "成田",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1587H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "15:51",
         "type": "普通",
         "dest": "高萩",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1187M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "16:02",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1689H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "16:11",
         "type": "特別快速",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "3189M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "16:13",
         "type": "普通",
         "dest": "水戸",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "391M",
+        "platform": 8,
+        "originUeno": true
       },
       {
         "time": "16:24",
         "type": "快速",
         "dest": "成田",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1671H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "16:32",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1193M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "16:42",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1651H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "16:51",
         "type": "普通",
         "dest": "高萩",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1195M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "17:03",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1733H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "17:10",
         "type": "普通",
         "dest": "勝田",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1197M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "17:22",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1791H",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "17:33",
         "type": "普通",
         "dest": "勝田",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1199M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "17:40",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1761H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "17:47",
         "type": "普通",
         "dest": "勝田",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "421M",
+        "platform": 10,
+        "originUeno": true
       },
       {
         "time": "17:54",
         "type": "快速",
         "dest": "成田",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1781H",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "18:02",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1831H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "18:10",
         "type": "普通",
         "dest": "水戸",
-        "green": null,
-        "note": "特定日時刻変更あり"
+        "green": true,
+        "note": "特定日時刻変更あり",
+        "trainNumber": "1223M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "18:19",
         "type": "快速",
         "dest": "成田",
-        "green": null,
-        "note": "特定日時刻変更あり"
+        "green": false,
+        "note": "特定日時刻変更あり",
+        "trainNumber": "1893H",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "18:24",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "2425M",
+        "platform": 10,
+        "originUeno": true
       },
       {
         "time": "18:34",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1863H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "18:40",
         "type": "普通",
         "dest": "勝田",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1227M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "18:49",
         "type": "快速",
         "dest": "成田",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1889H",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "18:54",
         "type": "普通",
         "dest": "勝田",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "429M",
+        "platform": 10,
+        "originUeno": true
       },
       {
         "time": "19:02",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1987H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "19:10",
         "type": "普通",
         "dest": "勝田",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1231M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "19:17",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1951H",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "19:24",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "2433M",
+        "platform": 10,
+        "originUeno": true
       },
       {
         "time": "19:33",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1991H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "19:41",
         "type": "普通",
         "dest": "勝田",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1235M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "19:48",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "1933H",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "19:54",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "2437M",
+        "platform": 10,
+        "originUeno": true
       },
       {
         "time": "20:04",
         "type": "快速",
         "dest": "成田",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2071H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "20:10",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1239M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "20:17",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2061H",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "20:24",
         "type": "普通",
         "dest": "水戸",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "441M",
+        "platform": 10,
+        "originUeno": true
       },
       {
         "time": "20:33",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2063H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "20:41",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1243M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "20:47",
         "type": "快速",
         "dest": "成田",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2031H",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "20:56",
         "type": "普通",
         "dest": "勝田",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "445M",
+        "platform": 9,
+        "originUeno": true
       },
       {
         "time": "21:07",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2151H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "21:15",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1247M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "21:24",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2187H",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "21:34",
         "type": "普通",
         "dest": "勝田",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "449M",
+        "platform": 10,
+        "originUeno": true
       },
       {
         "time": "21:44",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2191H",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "21:54",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1251M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "22:02",
         "type": "快速",
         "dest": "成田",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2233H",
+        "platform": 11,
+        "originUeno": true
       },
       {
         "time": "22:11",
         "type": "普通",
         "dest": "勝田",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1253M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "22:22",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2281H",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "22:32",
         "type": "普通",
         "dest": "土浦",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "2455M",
+        "platform": 10,
+        "originUeno": true
       },
       {
         "time": "22:42",
         "type": "快速",
         "dest": "成田",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2261H",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "22:52",
         "type": "普通",
         "dest": "勝田",
-        "green": null,
-        "note": ""
+        "green": true,
+        "note": "",
+        "trainNumber": "1257M",
+        "platform": 6,
+        "originUeno": false
       },
       {
         "time": "23:02",
         "type": "快速",
         "dest": "取手",
-        "green": null,
-        "note": ""
+        "green": false,
+        "note": "",
+        "trainNumber": "2363H",
+        "platform": 12,
+        "originUeno": true
       },
       {
         "time": "23:12",
@@ -3801,7 +4710,8 @@
         "green": true,
         "note": "",
         "platform": 6,
-        "originUeno": false
+        "originUeno": false,
+        "trainNumber": "1259M"
       },
       {
         "time": "23:21",
@@ -3810,7 +4720,8 @@
         "green": false,
         "note": "",
         "platform": 12,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "2371H"
       },
       {
         "time": "23:31",
@@ -3819,7 +4730,8 @@
         "green": false,
         "note": "",
         "platform": 10,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "2351H"
       },
       {
         "time": "23:42",
@@ -3828,7 +4740,8 @@
         "green": true,
         "note": "",
         "platform": 11,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "2461M"
       },
       {
         "time": "23:49",
@@ -3837,7 +4750,8 @@
         "green": false,
         "note": "",
         "platform": 10,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "2331H"
       },
       {
         "time": "24:00",
@@ -3846,7 +4760,8 @@
         "green": false,
         "note": "",
         "platform": 12,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "2487H"
       },
       {
         "time": "24:12",
@@ -3855,7 +4770,8 @@
         "green": false,
         "note": "",
         "platform": 11,
-        "originUeno": true
+        "originUeno": true,
+        "trainNumber": "2491H"
       }
     ]
   },
